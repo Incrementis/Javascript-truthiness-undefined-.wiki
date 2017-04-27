@@ -1,9 +1,9 @@
 # Welcome to the Javascript-truthiness-undefined- wiki!
 
-Like many other languages, javascript has _**boolean **_ data types which are used to falsfiy statements. 
+Like many other languages, javascript has _**boolean**_ data types which are used to falsfiy statements. 
 Most Javascript values are inherent _**true**_ (truthy).
 
-The following operators are examples which work with _**boolean **_ values, but actually accept any values:
+The following operators are examples which work with _**boolean**_ values, but actually accept any values:
 
 |**Operator**|**Name**    |
 |------------|------------|
@@ -23,6 +23,23 @@ Beside the inherent truthy values, there exist exactly seven falsy ones. These a
 |"_**null**_"     |Absence of any object value              |
 |"_**undefined**_"|Variable has not been assigned a value   |
 
+The values empty _**string**_ and _**0**_ could be troublesome. As an example a sample of the function _**unwanted**_ in "**truthiness.js**" shall be taken:
 
+```javascript
+function unwanted(first, second)
+{
+	
+	if(!first)
+	{
+		first = 200;
+	}
+		
+	if(!second)
+	{
+		second = 300;
+	}
+	
+}
+```
 
 STILL IN WORK!!
