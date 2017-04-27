@@ -41,5 +41,13 @@ function unwanted(first, second)
 	
 }
 ```
+Giving the parameters "_**first**_" and "_**second**_" the value of empty _**string**_ and/or _**0**_ will activate the definition of the _**if**_ statements. 
+
+## Content
+
+The user interaction part after setting some input value should looks like the content as seen below by starting "**index.html**" in a web browser.
+
+![ERROR: No Image found!](https://github.com/Incrementis/Javascript-truthiness-undefined-/blob/master/wiki_images/Figure1.jpg)
+
 
 STILL IN WORK!!
