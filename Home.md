@@ -43,11 +43,18 @@ function unwanted(first, second)
 ```
 Giving the parameters "_**first**_" and "_**second**_" the value of empty _**string**_ and/or _**0**_ will activate the definition of the _**if**_ statements. 
 
+A solution for undefined values should be found in the function _**wanted**_ in "**truthiness.js**"
+
 ## Content
 
 The user interaction part after setting some input value should looks like the content as seen below by starting "**index.html**" in a web browser.
 
 ![ERROR: No Image found!](https://github.com/Incrementis/Javascript-truthiness-undefined-/blob/master/wiki_images/Figure1.jpg)
 
+Depending what the values are in "_Setting Values_" the results are shown in "_Unwanted Results_" and "_Wanted Results_" by pressing the button "_Calculate_". 
 
-STILL IN WORK!!
+* "_Unwanted Results_" shows the results of the function _**unwanted**_ in the file "**truthiness.js**".
+
+* "_Wanted Results_" shows the results of the function _**wanted**_ in the file "**truthiness.js**".
+
+Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
