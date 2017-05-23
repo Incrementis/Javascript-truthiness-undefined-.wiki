@@ -1,6 +1,6 @@
 # Welcome to the Javascript-truthiness-undefined- wiki!
 
-Like many other languages, javascript has _**boolean**_ data types which are used to falsfiy statements. 
+Like many other languages, javascript has _**boolean**_ data types which are used to falsify statements. 
 Most Javascript values are inherent _**true**_ (truthy).
 
 The following operators are examples which work with _**boolean**_ values, but actually accept any values:
