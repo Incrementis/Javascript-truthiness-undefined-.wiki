@@ -47,7 +47,7 @@ A solution for undefined values should be found in the function _**wanted**_ in 
 
 ## Content
 
-The user interaction part after setting some input values should looks like the content as seen below by starting "**index.html**" in a web browser.
+The user interaction part after setting some input values should look like the content as seen below by starting "**index.html**" in a web browser.
 
 ![ERROR: No Image found!](https://github.com/Incrementis/Javascript-truthiness-undefined-/blob/master/wiki_images/Figure1.jpg)
 
