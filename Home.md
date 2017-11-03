@@ -1,5 +1,9 @@
 # Welcome to the Javascript-truthiness-undefined- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 Like many other languages, javascript has _**boolean**_ data types which are used to falsify statements. 
 Most Javascript values are inherent _**true**_ (truthy).
 
